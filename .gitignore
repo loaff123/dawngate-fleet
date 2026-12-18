@@ -1,0 +1,13 @@
+# Keep the local working materials and capture tools out of the public project.
+/*
+!/.gitignore
+!/.gitattributes
+!/.nojekyll
+!/README.md
+!/index.html
+!/serve.cjs
+!/启动舰队.cmd
+!/设计说明.md
+!/src/
+!/vendor/
+!/preview/

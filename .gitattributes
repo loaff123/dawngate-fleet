@@ -1,0 +1,10 @@
+# Preserve the original Windows launcher and byte-verified runtime.
+*.cmd -text
+*.jpg binary
+*.js -text
+*.cjs -text
+*.html -text
+*.md -text
+vendor/LICENSE -text
+.gitignore text eol=lf
+.gitattributes text eol=lf
