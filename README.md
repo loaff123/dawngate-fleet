@@ -41,9 +41,3 @@ await film.frame(3000)
 ```
 
 Call `film.end()` to resume. Frame indices are zero-based. At 60 fps the last index is 4,799. At 3 fps it is 239. The canvas follows the browser viewport up to 3840 × 2160.
-
-## Credits
-
-- Code generates the ship geometry, lighting and motion.
-- The *Starship Formation* brief (《星际战舰编队》) comes from [Wendystar0628’s benchmark](https://github.com/Wendystar0628/AI-All-Round-Bench). The visual brief included stills from 《双翎》. All images on this page are renders of *Dawngate Fleet*.
-- [Three.js r180](https://threejs.org/) · [MIT license for Three.js](vendor/LICENSE)
