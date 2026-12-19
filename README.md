@@ -18,6 +18,8 @@ A 32-block skiff skims the hull of a 1,120-block flagship. The camera pulls back
 
 [Open the film](https://loaff123.github.io/dawngate-fleet/) in desktop Chrome with hardware acceleration enabled. Give it a few seconds to generate the ships, stars and planet. Playback starts automatically and loops. Press **F11** for full screen on Windows.
 
+Open **Film notes** for a short introduction. Use **English / 中文** in the top right to switch languages without restarting. The controls fade when idle. Move the pointer, tap the scene or press Tab to bring them back. They stay hidden during frame export.
+
 ## Run locally
 
 Extract the ZIP. On Windows with Node.js and Chrome installed, double-click **启动舰队.cmd**, or run the following command at the project root. Keep the terminal open during playback.

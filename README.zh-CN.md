@@ -2,9 +2,9 @@
 
 [English](README.md) · **简体中文**
 
-**[在浏览器中观看](https://loaff123.github.io/dawngate-fleet/)**　·　[下载工程](https://github.com/loaff123/dawngate-fleet/archive/refs/heads/main.zip)　·　[设计说明](设计说明.md)
+**[在浏览器中观看](https://loaff123.github.io/dawngate-fleet/?lang=zh)**　·　[下载工程](https://github.com/loaff123/dawngate-fleet/archive/refs/heads/main.zip)　·　[设计说明](设计说明.md)
 
-[![37 艘战舰在蓝色行星上空展开，前卫舰从两翼掠过](preview/fleet.jpg)](https://loaff123.github.io/dawngate-fleet/)
+[![37 艘战舰在蓝色行星上空展开，前卫舰从两翼掠过](preview/fleet.jpg)](https://loaff123.github.io/dawngate-fleet/?lang=zh)
 
 《曦门》是一部用 Three.js 和 WebGL 2 实时渲染的无声体素短片，每轮 80 秒，片尾接回开场。
 
@@ -17,6 +17,8 @@
 ## 观看
 
 推荐在支持 WebGL 2、启用硬件加速的桌面版 Chrome 中观看。首次载入会生成模型、星空和行星，约需几秒。影片自动循环，按 **F11** 全屏。上面的截图只用于展示，片中的舰体、光效和运动全部由代码生成。
+
+从右上角选择 **English / 中文** 可原地切换语言。点「短片介绍」可以查看故事简介。控件会自动隐去，移动鼠标、轻触画面或按 Tab 即可唤回。导出时控件会完全隐藏。
 
 ## 本地运行
 

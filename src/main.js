@@ -108,6 +108,7 @@ window.videoExport={
     if(runId!=='tour')throw new RangeError('Unknown run')
     const rate=options.fps??60
     if(!Number.isFinite(rate)||rate<=0)throw new RangeError('Invalid fps')
+    document.getElementById('viewer-tools').hidden=true
     fps=rate;count=Math.ceil(LENGTH*fps)
     await renderExport(0)
     return {frames:count}
@@ -120,6 +121,7 @@ window.videoExport={
     if(!fps)return
     resumeAt=performance.now()
     origin=resumeAt-now*1000
+    document.getElementById('viewer-tools').hidden=new URLSearchParams(location.search).has('still')
     fps=0
   }
 }

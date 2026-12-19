@@ -1,15 +1,48 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<title>曦门 · 星际战舰编队</title>
+<title data-zh="曦门 · 星际战舰编队">Dawngate Fleet · A Voxel Short Film</title>
+<meta name="description" content="Follow a skiff through a fleet of 37 ships in an 80-second voxel film rendered in real time." data-cn="跟随小艇飞越 37 艘星际战舰。浏览器实时渲染的 80 秒体素短片。" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="data:,">
 <style>
 * { margin:0; padding:0 }
 body { background:#040917; overflow:hidden }
 canvas { display:block; width:100vw; height:100vh }
+#viewer-tools{--ink:#eaf3ff;--paper:#08152ae6;--edge:#b9d5f544;--accent:#ffb663;--active:#ffce92}
+#viewer-tools{position:fixed;top:max(14px,env(safe-area-inset-top));right:max(14px,env(safe-area-inset-right));z-index:1;font:14px/1.55 system-ui,"Microsoft YaHei",sans-serif;transition:opacity .25s;color:var(--ink)}
+#viewer-tools.idle:not(:has(:focus-visible,[aria-expanded=true])){opacity:0;pointer-events:none}
+#viewer-tools .bar,#notes{background:var(--paper);border:1px solid var(--edge);border-radius:10px;box-shadow:0 3px 14px #10233118;backdrop-filter:blur(12px)}
+#viewer-tools .bar{display:flex;align-items:center;gap:12px;width:max-content;margin-left:auto;padding:0 14px;font-size:13px}
+#viewer-tools a,#viewer-tools button{cursor:pointer;color:inherit}
+#viewer-tools button{background:none;font:inherit;border:0;padding:0;display:flex;align-items:center;gap:7px}
+#viewer-tools button::after{content:"";height:15px;margin-left:5px;border-right:1px solid var(--edge)}
+#viewer-tools button::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent)}
+#viewer-tools .bar a,#viewer-tools button{line-height:38px;text-decoration:none}
+#viewer-tools a[aria-current=true],#viewer-tools a:hover,#viewer-tools button:hover{color:var(--active);text-decoration:underline;text-underline-offset:4px}
+#viewer-tools :focus-visible{outline:2px solid var(--active);outline-offset:2px}
+#notes{box-sizing:border-box;width:min(322px,calc(100vw - 32px));margin:8px 0 0;padding:17px 19px;max-height:calc(100dvh - 85px);overflow:auto}
+#notes h1{font:600 21px/1.25 Georgia,"Songti SC",serif;margin:0 0 10px}
+#notes p{margin:8px 0 0}
+#notes a{display:inline-block;text-underline-offset:4px;margin-top:12px}
+@media(prefers-reduced-motion:reduce){#viewer-tools{transition:none}}
 </style>
 </head>
-<body><canvas></canvas><script type="module" src="./src/main.js"></script></body>
+<body>
+<canvas aria-label="Dawngate Fleet, an 80-second silent film about a skiff flying through a fleet of 37 starships." data-cn="曦门，80 秒无声短片。跟随小艇飞越由 37 艘星际战舰组成的编队。"></canvas>
+<nav id="viewer-tools" aria-label="Viewing options">
+  <div class="bar">
+    <button id="show-notes" type="button" aria-expanded="false" aria-controls="notes" data-zh="短片介绍">Film notes</button>
+    <a href="?lang=en" hreflang="en" lang="en" aria-current="true">English</a>
+    <a href="?lang=zh" hreflang="zh-CN" lang="zh-CN">中文</a>
+  </div>
+  <section id="notes" hidden>
+    <h1 data-zh="曦门 · 星际战舰编队">Dawngate Fleet</h1>
+    <p data-zh="一艘小艇贴着旗舰外壳掠过，穿进机库。跟着它飞过由 37 艘战舰组成的舰队。">A skiff skims the flagship’s hull and slips into the hangar. Follow its flight through a fleet of 37 ships.</p>
+    <p data-zh="80 秒无声循环短片。浏览器实时渲染每一帧。在 Windows 上按 F11 可全屏观看。">This silent 80-second film loops automatically. Your browser renders every frame in real time. Press F11 for full screen on Windows.</p>
+  </section>
+</nav>
+<script src="./src/language.js"></script>
+<script type="module" src="./src/main.js"></script></body>
 </html>
