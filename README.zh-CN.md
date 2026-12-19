@@ -42,6 +42,6 @@ await film.frame(3000)
 
 ## 制作
 
-- 使用 OpenAI Codex 制作的原创舰队与镜头。
-- 创作题目来自 [Wendystar 的 AI-All-Round-Bench](https://github.com/Wendystar0628/AI-All-Round-Bench) 中的《星际战舰编队》。视觉参考含《双翎》的静帧，本页图片均来自《曦门》的实际渲染。
+- 战舰造型、灯光和运动都由代码生成。
+- 创作题目来自 [Wendystar0628 的题集](https://github.com/Wendystar0628/AI-All-Round-Bench) 中的《星际战舰编队》。视觉参考含《双翎》的静帧，本页图片均来自《曦门》的实际渲染。
 - [Three.js r180](https://threejs.org/) · [Three.js 的 MIT 许可](vendor/LICENSE)
